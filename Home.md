@@ -1,3 +1,3 @@
-Welcome to the Bro Analysis Tools wiki!
+Welcome to the Zeek Analysis Tools wiki!
 
-The main documentation for the Bro Analysis Tools project is [here](https://bat-tools.readthedocs.io/en/latest/).
+The main documentation for the Zeek Analysis Tools project is [here](https://supercowpowers.github.io/zat/).
